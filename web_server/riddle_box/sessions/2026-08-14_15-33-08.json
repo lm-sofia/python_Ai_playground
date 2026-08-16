@@ -1,0 +1,29 @@
+{
+  "current_session": "2026-08-14_15-33-08",
+  "message": [
+    {
+      "role": "user",
+      "content": "小美女"
+    },
+    {
+      "role": "assistant",
+      "content": "你好呀！我是猜字谜小助手。来一题：九十九（打一字）"
+    },
+    {
+      "role": "user",
+      "content": "提示一下"
+    },
+    {
+      "role": "assistant",
+      "content": "想想“百”字少了点什么？"
+    },
+    {
+      "role": "user",
+      "content": "白"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！答对了！就是“白”字！要不要再来一题？"
+    }
+  ]
+}
